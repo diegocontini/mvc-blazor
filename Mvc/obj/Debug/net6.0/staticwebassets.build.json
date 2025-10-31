@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "qkn2dWk+lzgTq2yu8/h/ePLkh+er09dn7/VLTu1k2yo=",
+  "Hash": "wH6KipvXlmUeguWxBQFDkWCdbeVpWR1oUeK2aJfR9dY=",
   "Source": "Mvc",
   "BasePath": "/",
   "Mode": "Root",
@@ -185,7 +185,26 @@
       "AssetTraitValue": "runtime",
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
-      "OriginalItemSpec": "/Users/diego/.nuget/packages/microsoft.aspnetcore.authorization/6.0.16/lib/net6.0/Microsoft.AspNetCore.Authorization.dll"
+      "OriginalItemSpec": "/Users/diego/.nuget/packages/microsoft.aspnetcore.authorization/6.0.26/lib/net6.0/Microsoft.AspNetCore.Authorization.dll"
+    },
+    {
+      "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Components.Authorization.dll",
+      "SourceId": "Mvc",
+      "SourceType": "Computed",
+      "ContentRoot": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/",
+      "BasePath": "/",
+      "RelativePath": "_framework/Microsoft.AspNetCore.Components.Authorization.dll",
+      "AssetKind": "Build",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "WasmResource",
+      "AssetTraitValue": "runtime",
+      "CopyToOutputDirectory": "PreserveNewest",
+      "CopyToPublishDirectory": "Never",
+      "OriginalItemSpec": "/Users/diego/.nuget/packages/microsoft.aspnetcore.components.authorization/6.0.26/lib/net6.0/Microsoft.AspNetCore.Components.Authorization.dll"
     },
     {
       "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Components.dll",
@@ -204,7 +223,7 @@
       "AssetTraitValue": "runtime",
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
-      "OriginalItemSpec": "/Users/diego/.nuget/packages/microsoft.aspnetcore.components/6.0.16/lib/net6.0/Microsoft.AspNetCore.Components.dll"
+      "OriginalItemSpec": "/Users/diego/.nuget/packages/microsoft.aspnetcore.components/6.0.26/lib/net6.0/Microsoft.AspNetCore.Components.dll"
     },
     {
       "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Components.Forms.dll",
@@ -280,7 +299,7 @@
       "AssetTraitValue": "runtime",
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
-      "OriginalItemSpec": "/Users/diego/.nuget/packages/microsoft.aspnetcore.metadata/6.0.16/lib/net6.0/Microsoft.AspNetCore.Metadata.dll"
+      "OriginalItemSpec": "/Users/diego/.nuget/packages/microsoft.aspnetcore.metadata/6.0.26/lib/net6.0/Microsoft.AspNetCore.Metadata.dll"
     },
     {
       "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.CSharp.dll",
@@ -508,7 +527,7 @@
       "AssetTraitValue": "runtime",
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
-      "OriginalItemSpec": "/Users/diego/.nuget/packages/microsoft.extensions.logging.abstractions/6.0.3/lib/net6.0/Microsoft.Extensions.Logging.Abstractions.dll"
+      "OriginalItemSpec": "/Users/diego/.nuget/packages/microsoft.extensions.logging.abstractions/6.0.4/lib/net6.0/Microsoft.Extensions.Logging.Abstractions.dll"
     },
     {
       "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.Extensions.Logging.dll",
@@ -4615,6 +4634,25 @@
       "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.CSharp.dll"
     },
     {
+      "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/7gho0z4p8d.gz",
+      "SourceId": "Mvc",
+      "SourceType": "Computed",
+      "ContentRoot": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/",
+      "BasePath": "/",
+      "RelativePath": "_framework/Microsoft.AspNetCore.Components.dll.gz",
+      "AssetKind": "Build",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Components.dll",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "CopyToOutputDirectory": "PreserveNewest",
+      "CopyToPublishDirectory": "Never",
+      "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Components.dll"
+    },
+    {
       "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/7nqkhire1r.gz",
       "SourceId": "Mvc",
       "SourceType": "Computed",
@@ -5223,25 +5261,6 @@
       "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Components.Web.dll"
     },
     {
-      "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/e15ztatgh5.gz",
-      "SourceId": "Mvc",
-      "SourceType": "Computed",
-      "ContentRoot": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/",
-      "BasePath": "/",
-      "RelativePath": "_framework/Microsoft.AspNetCore.Metadata.dll.gz",
-      "AssetKind": "Build",
-      "AssetMode": "All",
-      "AssetRole": "Alternative",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Metadata.dll",
-      "AssetTraitName": "Content-Encoding",
-      "AssetTraitValue": "gzip",
-      "CopyToOutputDirectory": "PreserveNewest",
-      "CopyToPublishDirectory": "Never",
-      "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Metadata.dll"
-    },
-    {
       "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/e2rloqtuso.gz",
       "SourceId": "Mvc",
       "SourceType": "Computed",
@@ -5259,25 +5278,6 @@
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
       "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/System.Reflection.TypeExtensions.dll"
-    },
-    {
-      "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/e9dkrzu5v2.gz",
-      "SourceId": "Mvc",
-      "SourceType": "Computed",
-      "ContentRoot": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/",
-      "BasePath": "/",
-      "RelativePath": "_framework/Microsoft.Extensions.Logging.Abstractions.dll.gz",
-      "AssetKind": "Build",
-      "AssetMode": "All",
-      "AssetRole": "Alternative",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.Extensions.Logging.Abstractions.dll",
-      "AssetTraitName": "Content-Encoding",
-      "AssetTraitValue": "gzip",
-      "CopyToOutputDirectory": "PreserveNewest",
-      "CopyToPublishDirectory": "Never",
-      "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.Extensions.Logging.Abstractions.dll"
     },
     {
       "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/eca336rpv6.gz",
@@ -5430,25 +5430,6 @@
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
       "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/System.Runtime.Serialization.Formatters.dll"
-    },
-    {
-      "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/f78a9tbmgk.gz",
-      "SourceId": "Mvc",
-      "SourceType": "Computed",
-      "ContentRoot": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/",
-      "BasePath": "/",
-      "RelativePath": "_framework/Microsoft.AspNetCore.Components.dll.gz",
-      "AssetKind": "Build",
-      "AssetMode": "All",
-      "AssetRole": "Alternative",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Components.dll",
-      "AssetTraitName": "Content-Encoding",
-      "AssetTraitValue": "gzip",
-      "CopyToOutputDirectory": "PreserveNewest",
-      "CopyToPublishDirectory": "Never",
-      "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Components.dll"
     },
     {
       "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/fcoi2a98yj.gz",
@@ -5734,6 +5715,25 @@
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
       "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/System.Diagnostics.DiagnosticSource.dll"
+    },
+    {
+      "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/h5rlhjcc57.gz",
+      "SourceId": "Mvc",
+      "SourceType": "Computed",
+      "ContentRoot": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/",
+      "BasePath": "/",
+      "RelativePath": "_framework/Microsoft.AspNetCore.Authorization.dll.gz",
+      "AssetKind": "Build",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Authorization.dll",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "CopyToOutputDirectory": "PreserveNewest",
+      "CopyToPublishDirectory": "Never",
+      "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Authorization.dll"
     },
     {
       "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/hehisk0lt8.gz",
@@ -6762,25 +6762,6 @@
       "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/System.Linq.Expressions.dll"
     },
     {
-      "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/serztn3juz.gz",
-      "SourceId": "Mvc",
-      "SourceType": "Computed",
-      "ContentRoot": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/",
-      "BasePath": "/",
-      "RelativePath": "_framework/Microsoft.AspNetCore.Authorization.dll.gz",
-      "AssetKind": "Build",
-      "AssetMode": "All",
-      "AssetRole": "Alternative",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Authorization.dll",
-      "AssetTraitName": "Content-Encoding",
-      "AssetTraitValue": "gzip",
-      "CopyToOutputDirectory": "PreserveNewest",
-      "CopyToPublishDirectory": "Never",
-      "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Authorization.dll"
-    },
-    {
       "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/sfua83oyvq.gz",
       "SourceId": "Mvc",
       "SourceType": "Computed",
@@ -7047,6 +7028,25 @@
       "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/System.Console.dll"
     },
     {
+      "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/vh5iriakbu.gz",
+      "SourceId": "Mvc",
+      "SourceType": "Computed",
+      "ContentRoot": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/",
+      "BasePath": "/",
+      "RelativePath": "_framework/Microsoft.AspNetCore.Components.Authorization.dll.gz",
+      "AssetKind": "Build",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Components.Authorization.dll",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "CopyToOutputDirectory": "PreserveNewest",
+      "CopyToPublishDirectory": "Never",
+      "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Components.Authorization.dll"
+    },
+    {
       "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/vj8gi7x2vd.gz",
       "SourceId": "Mvc",
       "SourceType": "Computed",
@@ -7275,6 +7275,25 @@
       "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/System.Runtime.CompilerServices.VisualC.dll"
     },
     {
+      "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/wy3lar6sdl.gz",
+      "SourceId": "Mvc",
+      "SourceType": "Computed",
+      "ContentRoot": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/",
+      "BasePath": "/",
+      "RelativePath": "_framework/Microsoft.Extensions.Logging.Abstractions.dll.gz",
+      "AssetKind": "Build",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.Extensions.Logging.Abstractions.dll",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "CopyToOutputDirectory": "PreserveNewest",
+      "CopyToPublishDirectory": "Never",
+      "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.Extensions.Logging.Abstractions.dll"
+    },
+    {
       "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/wy6gtf1xyp.gz",
       "SourceId": "Mvc",
       "SourceType": "Computed",
@@ -7311,6 +7330,25 @@
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
       "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/System.ServiceProcess.dll"
+    },
+    {
+      "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/x7a9086vnt.gz",
+      "SourceId": "Mvc",
+      "SourceType": "Computed",
+      "ContentRoot": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/",
+      "BasePath": "/",
+      "RelativePath": "_framework/Microsoft.AspNetCore.Metadata.dll.gz",
+      "AssetKind": "Build",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Metadata.dll",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "CopyToOutputDirectory": "PreserveNewest",
+      "CopyToPublishDirectory": "Never",
+      "OriginalItemSpec": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Metadata.dll"
     },
     {
       "Identity": "/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/xbjarlnljs.gz",

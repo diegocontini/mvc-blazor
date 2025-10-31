@@ -1,5 +1,57 @@
 ﻿@page "/"
+@attribute [Authorize]
+@inject CustomAuthStateProvider AuthStateProvider
+@inject NavigationManager NavigationManager
 
-<PageTitle>Index</PageTitle>
+<PageTitle>Vehicle and Commission Management</PageTitle>
 
-<h1>Clean Blazor</h1>
+<h1>Welcome to Vehicle and Commission Management</h1>
+
+<AuthorizeView>
+    <Authorized>
+        <p>You are logged in as <strong>@context.User.Identity?.Name</strong></p>
+        
+        <AuthorizeView Roles="Admin">
+            <Authorized Context="adminContext">
+                <div class="alert alert-info">
+                    <h4>Admin Dashboard</h4>
+                    <p>As an admin, you have access to all system features:</p>
+                    <ul>
+                        <li>Manage vehicles</li>
+                        <li>Manage vendors</li>
+                        <li>Configure commission tables</li>
+                        <li>View all orders and commissions</li>
+                        <li>Generate reports</li>
+                    </ul>
+                </div>
+            </Authorized>
+        </AuthorizeView>
+        
+        <AuthorizeView Roles="Vendor">
+            <Authorized Context="vendorContext">
+                <div class="alert alert-info">
+                    <h4>Vendor Dashboard</h4>
+                    <p>As a vendor, you can:</p>
+                    <ul>
+                        <li>View available vehicles</li>
+                        <li>Register new sales</li>
+                        <li>Check your commission history</li>
+                    </ul>
+                </div>
+            </Authorized>
+        </AuthorizeView>
+        
+        <button class="btn btn-danger" @onclick="HandleLogout">Logout</button>
+    </Authorized>
+    <NotAuthorized>
+        <p>You are not logged in. Please <a href="login">login</a> to access the system.</p>
+    </NotAuthorized>
+</AuthorizeView>
+
+@code {
+    private async Task HandleLogout()
+    {
+        await AuthStateProvider.LogoutAsync();
+        NavigationManager.NavigateTo("/login");
+    }
+}

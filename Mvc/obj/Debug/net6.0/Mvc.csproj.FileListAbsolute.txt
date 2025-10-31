@@ -611,12 +611,9 @@
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/staticwebassets.pack.json
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/scopedcss/bundle/Mvc.styles.css
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/4ga572marl.gz
-/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/serztn3juz.gz
-/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/f78a9tbmgk.gz
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/em258ke7cl.gz
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/dvp2dzpnw1.gz
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/znw16ki4u9.gz
-/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/e15ztatgh5.gz
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/rqf0ckmka4.gz
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/zy9vc6238l.gz
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/7925lbqgre.gz
@@ -628,7 +625,6 @@
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/zwad6ly9nq.gz
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/0m1f31nvu5.gz
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/hpgxf4zpgi.gz
-/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/e9dkrzu5v2.gz
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/84yziz8pbt.gz
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/m4pxr1mxnf.gz
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/gdej08l3c2.gz
@@ -814,3 +810,11 @@
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/refint/Mvc.dll
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/Mvc.pdb
 /Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/ref/Mvc.dll
+/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Components.Authorization.dll
+/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/wwwroot/_framework/Microsoft.AspNetCore.Components.Authorization.dll.gz
+/Users/diego/dev/projects/utfpr/Mvc/Mvc/bin/Debug/net6.0/Microsoft.AspNetCore.Components.Authorization.dll
+/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/h5rlhjcc57.gz
+/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/7gho0z4p8d.gz
+/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/vh5iriakbu.gz
+/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/x7a9086vnt.gz
+/Users/diego/dev/projects/utfpr/Mvc/Mvc/obj/Debug/net6.0/compressed/wy3lar6sdl.gz
